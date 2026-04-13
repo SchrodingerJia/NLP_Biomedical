@@ -1,0 +1,12 @@
+numpy
+scipy
+pandas
+matplotlib
+scikit-learn
+torch
+transformers
+datasets
+peft
+gensim
+nltk
+tokenizers
